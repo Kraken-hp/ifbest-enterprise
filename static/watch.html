@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Просмотр видео · IfBest Enterprise</title>
+  <link rel="stylesheet" href="/static/styles.css">
+  <script src="/static/watch.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к содержимому</a>
+  <header class="header"><div class="container header-content">
+    <a class="brand" href="/" aria-label="IfBest Enterprise — главная"><span class="brand-mark" aria-hidden="true">if</span><span class="brand-name">IfBest <span>Enterprise</span></span></a>
+    <span class="header-label">Корпоративная видеотека</span>
+  </div></header>
+  <main class="container watch-layout" id="main">
+    <a class="back-link" href="/">Все видео</a>
+    <p id="page-status" role="status">Загружаем видео…</p>
+    <button id="retry-video" class="button secondary" type="button" hidden>Загрузить видео снова</button>
+    <section id="watch-content" hidden aria-labelledby="video-title">
+      <p class="eyebrow">Тестовый ролик</p>
+      <h1 id="video-title">Просмотр видео</h1>
+      <video id="player" controls playsinline preload="metadata" aria-labelledby="video-title"></video>
+      <div class="player-toolbar">
+        <p class="views" aria-live="polite">Просмотров: <strong id="view-count">0</strong></p>
+        <button id="copy-link" class="button" type="button">Скопировать ссылку</button>
+      </div>
+      <p id="view-status" role="status"></p>
+      <button id="retry-view" class="button secondary" hidden>Повторить учёт просмотра</button>
+      <p id="copy-status" role="status"></p>
+      <label id="manual-copy" hidden>Ссылка на видео
+        <input id="share-url" type="text" readonly>
+      </label>
+    </section>
+    <noscript><p>Для просмотра включи JavaScript в браузере.</p></noscript>
+  </main>
+  <footer class="container footer">IfBest Enterprise · Корпоративная библиотека видео</footer>
+</body>
+</html>

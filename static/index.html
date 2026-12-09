@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Корпоративная видеотека IfBest Enterprise: обучающие видео, инструкции и записи встреч.">
+    <title>Корпоративная видеотека IfBest</title>
+    <link rel="stylesheet" href="/static/styles.css">
+    <script src="/static/catalog.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Перейти к содержимому</a>
+    <header class="header">
+      <div class="container header-content">
+        <a class="brand" href="/" aria-label="IfBest Enterprise — главная">
+          <span class="brand-mark" aria-hidden="true">if</span>
+          <span class="brand-name">IfBest <span>Enterprise</span></span>
+        </a>
+        <span class="header-label">Корпоративная видеотека</span>
+      </div>
+    </header>
+    <main class="container" id="main">
+      <section class="intro" aria-labelledby="page-title">
+        <p class="eyebrow">Библиотека знаний</p>
+        <h1 id="page-title">Корпоративная видеотека IfBest</h1>
+        <p class="description">Обучающие видео, инструкции и записи встреч — в одном месте.</p>
+      </section>
+      <section class="library" aria-labelledby="library-title">
+        <div class="section-heading">
+          <h2 id="library-title">Все видео</h2>
+        </div>
+        <p id="catalog-status" role="status">Загружаем видео…</p>
+        <button id="retry-catalog" class="button secondary" hidden>Попробовать снова</button>
+        <div id="video-grid" class="video-grid"></div>
+        <div id="empty-catalog" class="empty-state" hidden>
+          <svg class="video-icon" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+            <rect x="8" y="14" width="48" height="36" rx="8" stroke="currentColor" stroke-width="2"/>
+            <path d="m27 24 13 8-13 8V24Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+          </svg>
+          <h3>Видеотека пока пуста</h3>
+          <p>Видео появятся здесь после добавления в библиотеку.</p>
+        </div>
+        <noscript><p>Для загрузки списка видео включи JavaScript в браузере.</p></noscript>
+      </section>
+    </main>
+    <footer class="container footer">IfBest Enterprise · Корпоративная библиотека видео</footer>
+  </body>
+</html>
