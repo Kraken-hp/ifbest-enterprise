@@ -1,0 +1,10 @@
+Тестовые MP4 для учебного проекта IfBest Enterprise.
+Источник: https://samplelib.com/sample-mp4.html
+На странице источника указано, что тестовые ролики доступны без лицензионных ограничений.
+
+sample-5s.mp4 — https://samplelib.com/mp4/sample-5s-360p.mp4
+sample-10s.mp4 — https://samplelib.com/mp4/sample-10s-360p.mp4
+sample-15s.mp4 — https://samplelib.com/mp4/sample-15s-360p.mp4
+
+Ролики показывают дорожное движение и используются только для проверки плеера.
+Это демонстрационные файлы, а не реальные обучающие материалы IfBest.
